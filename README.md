@@ -1,252 +1,119 @@
-#  Cybersecurity Self-Study Roadmap
+# Cybersecurity Self-Study Roadmap
 
-**A free, beginner-friendly guide to learning cybersecurity from zero.**
+A structured, practical, and beginner-friendly roadmap for learning cybersecurity independently.
 
-Welcome! This repository is designed for students, beginners, and self-learners who want to enter the world of cybersecurity independently.
+This repository provides a progressive learning path covering computer fundamentals, Linux, networking, programming, cybersecurity principles, ethical hacking, web application security, and defensive security.
 
-You don't need a university degree, expensive courses, or previous cybersecurity experience. You need curiosity, consistency, patience, and a willingness to practice.
+Whether you are starting from zero or strengthening your existing skills, this roadmap helps you organize your learning and develop practical cybersecurity knowledge.
 
-The goal is to help you build real technical skills through structured learning, free resources, and hands-on exercises.
+## Learning Roadmap
 
-----
+Follow the eight core phases in order, or adapt the sequence to your existing knowledge.
 
-##  Who Is This Roadmap For?
+| Phase | Subject | Learning Materials |
+|---|---|---|
+| 01 | Computer & IT Fundamentals | [Open Phase 01](01-computer-it-fundamentals/README.md) |
+| 02 | Linux Fundamentals | [Open Phase 02](02-linux-fundamentals/README.md) |
+| 03 | Networking Fundamentals | [Open Phase 03](03-networking-fundamentals/README.md) |
+| 04 | Programming & Scripting | [Open Phase 04](04-programming-and-scripting/README.md) |
+| 05 | Cybersecurity Fundamentals | [Open Phase 05](05-cybersecurity-fundamentals/README.md) |
+| 06 | Ethical Hacking & Penetration Testing | [Open Phase 06](06-ethical-hacking-and-pentesting/README.md) |
+| 07 | Web Application Security | [Open Phase 07](07-web-application-security/README.md) |
+| 08 | Defensive Security & Blue Team | [Open Phase 08](08-defensive-security-blue-team/README.md) |
 
-- Students interested in cybersecurity.
-- Complete beginners with no technical background.
-- People who want to become ethical hackers or penetration testers.
-- Self-learners looking for free learning resources.
-- Anyone interested in understanding how systems, networks, and applications are secured.
+## Central Roadmap
 
-##  The Learning Roadmap
+Read [ROADMAP.md](ROADMAP.md) for the complete learning sequence, specialization paths, and progress guidance.
 
-Follow these phases in order. Build your foundations before moving to advanced topics.
+## Practical Projects
 
-### Phase 1 — Computer & IT Fundamentals
+Apply your knowledge through hands-on exercises and independent projects.
 
-Understand how computers and operating systems work.
+Explore the [Projects section](projects/README.md) for suggested projects covering:
 
-**Topics:**
-- Computer hardware and operating systems.
-- Filesystems and permissions.
-- Processes and services.
-- Command-line basics.
-- Virtual machines.
+- Linux and system administration
+- Networking and network security
+- Python and Bash automation
+- Web application security
+- Ethical hacking and penetration testing
+- Blue Team and defensive security
+- Digital forensics and incident response
+- AI and LLM security
 
-**Free resources:**
-- [Cisco Skills for All](https://skillsforall.com/)
-- [Linux Journey](https://linuxjourney.com/)
+## Learning Resources
 
-### Phase 2 — Linux & Command Line
+The roadmap references established cybersecurity learning platforms and documentation, including:
 
-Linux is an essential tool in cybersecurity.
-
-**Topics:**
-- Linux filesystem structure.
-- Basic terminal commands.
-- Users and permissions.
-- Processes and services.
-- Bash scripting.
-- SSH and remote connections.
-
-**Practice:**
-- [OverTheWire: Bandit](https://overthewire.org/wargames/bandit/)
-
-### Phase 3 — Networking Fundamentals
-
-You cannot understand cybersecurity without understanding networks.
-
-**Topics:**
-- IP addresses and subnetting.
-- TCP and UDP.
-- DNS and DHCP.
-- HTTP and HTTPS.
-- Ports and protocols.
-- Firewalls.
-- Routing and switching.
-
-**Free resources:**
-- [Cisco Networking Academy](https://www.netacad.com/)
-- [Cloudflare Learning Center](https://www.cloudflare.com/learning/)
-
-### Phase 4 — Programming & Scripting
-
-You don't need to become a software engineer, but programming will make you a better security professional.
-
-**Start with Python:**
-- Variables and data types.
-- Conditions and loops.
-- Functions.
-- Lists and dictionaries.
-- File handling.
-- Basic automation.
-
-**Also learn:**
-- Bash fundamentals.
-- Basic scripting and automation.
-
-**Free resources:**
-- [Python Official Tutorial](https://docs.python.org/3/tutorial/)
-- [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/)
-
-### Phase 5 — Cybersecurity Fundamentals
-
-Understand the foundations of information security.
-
-**Topics:**
-- CIA Triad: Confidentiality, Integrity, Availability.
-- Authentication and authorization.
-- Encryption and hashing.
-- Vulnerabilities and exploits.
-- Malware fundamentals.
-- Social engineering.
-- Risk management.
-- Security principles.
-
-**Free resources:**
-- [TryHackMe](https://tryhackme.com/)
-- [OWASP](https://owasp.org/)
-
-### Phase 6 — Ethical Hacking & Penetration Testing
-
-Learn how security professionals identify and validate vulnerabilities.
-
-**Topics:**
-- Reconnaissance.
-- Enumeration.
-- Port scanning.
-- Service identification.
-- Vulnerability assessment.
-- Basic exploitation concepts.
-- Privilege escalation fundamentals.
-- Security reporting.
-
-**Tools to explore:**
-- Nmap
-- Burp Suite
-- Wireshark
-- Gobuster
-- Metasploit
-- Netcat
-
-**Practice:**
 - [Hack The Box Academy](https://academy.hackthebox.com/)
 - [TryHackMe](https://tryhackme.com/)
-- [OverTheWire](https://overthewire.org/)
-
-### Phase 7 — Web Application Security
-
-Understand how websites and web applications can become vulnerable.
-
-**Topics:**
-- HTTP requests and responses.
-- Cookies and sessions.
-- Authentication vulnerabilities.
-- SQL Injection.
-- Cross-Site Scripting (XSS).
-- Access control vulnerabilities.
-- Server-Side Request Forgery (SSRF).
-- File upload vulnerabilities.
-
-**Practice:**
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security)
-- [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/)
-
-### Phase 8 — Defensive Security & Blue Team
-
-Cybersecurity isn't only about attacking systems. You also need to understand how to defend them.
-
-**Topics:**
-- System hardening.
-- Log analysis.
-- Incident response.
-- Network monitoring.
-- Threat detection.
-- Digital forensics fundamentals.
-- SIEM fundamentals.
-
-**Practice:**
+- [OWASP](https://owasp.org/)
+- [MITRE ATT&CK](https://attack.mitre.org/)
 - [CyberDefenders](https://cyberdefenders.org/)
 - [Blue Team Labs Online](https://blueteamlabs.online/)
 
----
+Check individual platforms for their current free and paid features.
 
-##  Practical Learning Rules
+## Who Is This Roadmap For?
 
-1. Never skip the fundamentals.
-2. Practice what you learn instead of only watching videos.
-3. Take notes and document your progress.
-4. Build small projects.
-5. Understand commands instead of blindly copying them.
-6. Learn how vulnerabilities work and how to prevent them.
-7. Review your mistakes and learn from them.
-8. Stay curious and keep experimenting.
+- Beginners entering cybersecurity.
+- Computer science and IT students.
+- Self-taught learners.
+- People interested in penetration testing.
+- People interested in SOC operations and defensive security.
+- Learners exploring cybersecurity specializations.
 
-##  Suggested Beginner Projects
+## How to Use This Repository
 
-Once you understand the fundamentals, try building:
+1. Start with the first phase unless you already understand its fundamentals.
+2. Study the topics and learning objectives.
+3. Complete the suggested exercises.
+4. Use the external resources for deeper learning.
+5. Complete practical projects.
+6. Check your understanding before moving forward.
+7. Choose a specialization as your knowledge develops.
 
-- A Python port scanner for your own lab.
-- A Bash system information script.
-- A basic network traffic analysis exercise using Wireshark.
-- A password-strength checker.
-- A simple log analysis tool.
-- A vulnerable web application testing lab.
+**Learning principle:** Focus on understanding and practical ability rather than simply completing a checklist.
 
-Document what you build, what you learned, and how you solved problems.
+## Specializations
 
----
+After developing the fundamentals, explore areas such as:
 
-##  Recommended Learning Platforms
+- Penetration Testing
+- Web Application Security
+- Red Team Operations
+- Blue Team Operations
+- Security Operations Center (SOC)
+- Digital Forensics and Incident Response (DFIR)
+- Application Security (AppSec)
+- Cloud Security
+- AI and LLM Security
+- Security Engineering
 
-| Platform | Main purpose |
-|---|---|
-| [OverTheWire](https://overthewire.org/) | Linux and command-line practice |
-| [TryHackMe](https://tryhackme.com/) | Beginner cybersecurity labs |
-| [Hack The Box Academy](https://academy.hackthebox.com/) | Technical cybersecurity training |
-| [PortSwigger Academy](https://portswigger.net/web-security) | Web application security |
-| [Cisco Skills for All](https://skillsforall.com/) | Networking fundamentals |
-| [OWASP](https://owasp.org/) | Application security knowledge |
-| [CyberDefenders](https://cyberdefenders.org/) | Blue Team and digital forensics |
+You do not need to master every area. Choose a primary direction and build supporting skills.
 
----
+## Legal and Ethical Disclaimer
 
-##  Learn Cybersecurity Legally
+This repository is intended strictly for educational and defensive security purposes.
 
-Only test systems that you own or have explicit permission to assess.
+All security testing must be conducted on systems you own, intentionally vulnerable training environments, or systems for which you have explicit authorization.
 
-Use intentionally vulnerable applications, authorized cybersecurity labs, and CTF platforms.
+Do not use the information or tools discussed here to access, damage, disrupt, or compromise systems without permission.
 
-Never attack real systems, networks, or accounts without authorization.
+Always follow applicable laws, platform rules, and responsible disclosure practices.
 
-The purpose of learning cybersecurity is to understand vulnerabilities, improve security, and protect systems.
+## Contributing
 
----
+Suggestions, corrections, improvements, and educational resources are welcome.
 
-##  Contributions
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting contributions.
 
-This is an open learning project, and contributions are welcome!
+## License
 
-You can help by:
+This project is distributed under the [MIT License](LICENSE).
 
-- Adding useful free learning resources.
-- Improving explanations.
-- Adding beginner-friendly exercises.
-- Fixing mistakes.
-- Sharing educational projects.
-- Improving the roadmap for new learners.
-
-Please keep contributions beginner-friendly, accurate, and legally appropriate.
+Third-party resources, tools, and materials referenced in this repository remain subject to their respective licenses and terms.
 
 ---
 
-##  Support the Project
-
-If this roadmap helps you, consider giving the repository a star and sharing it with other students.
-
-**Start small. Learn consistently. Practice legally. Build real skills.**
-
-Happy learning! :) 
-
-
- 
+**Learn. Practice. Understand. Build.**
